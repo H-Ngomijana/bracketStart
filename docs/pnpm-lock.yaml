@@ -103,8 +103,8 @@ importers:
         specifier: ^0.14.0
         version: 0.14.0
       markdownlint-rule-relative-links:
-        specifier: ^4.0.1
-        version: 4.2.0
+        specifier: ^5.0.1
+        version: 5.0.1
       postcss:
         specifier: ^8.5.3
         version: 8.5.6
@@ -2944,8 +2944,8 @@ packages:
     resolution: {integrity: sha512-no5ZfdqAdWGxftCLlySHSgddEjyW4kui4z7amQcGsSKfYC5v/ou+8mIQVyg9KQMeEZLNtz9OPDTj7nnTnoR4FQ==}
     engines: {node: '>=18'}
 
-  markdownlint-rule-relative-links@4.2.0:
-    resolution: {integrity: sha512-A81Bgl+ZeN9kBcWs79PQlE33ziqtA20rFGwfCgI8BDr03aJI4E2WOxp36hdvVwKC/owTVqj2O4ILpZVhdxwJ/g==}
+  markdownlint-rule-relative-links@5.0.1:
+    resolution: {integrity: sha512-siyArZC6ls9NsaxXlBOjscnmKXsGvQLYgmCwQxbkBYXT6UoOk6+SzaJbqFfaLKV89LJ6ircrLIplIaFitd8J7A==}
     engines: {node: '>=22.0.0'}
 
   markdownlint@0.35.0:
@@ -3150,6 +3150,11 @@ packages:
     resolution: {integrity: sha512-PXwfBhYu0hBCPw8Dn0E+WDYb7af3dSLVWKi3HGv84IdF4TyFoC0ysxFd0Goxw7nSv4T/PzEJQxsYsEiFCKo2BA==}
     engines: {node: '>=8.6'}
 
+  mime@4.1.0:
+    resolution: {integrity: sha512-X5ju04+cAzsojXKes0B/S4tcYtFAJ6tTMuSPBEn9CPGlrWr8Fiw7qYeLT0XyH80HSoAoqWCaz+MWKh22P7G1cw==}
+    engines: {node: '>=16'}
+    hasBin: true
+
   mimic-fn@4.0.0:
     resolution: {integrity: sha512-vqiC06CuhBTUdZH+RYl8sFrL096vA45Ok5ISO6sE/Mr1jRbGH4Csnhi8f3wKVl7x8mO4Au7Ir9D3Oyv1VYMFJw==}
     engines: {node: '>=12'}
@@ -3210,6 +3215,7 @@ packages:
   next@16.0.2:
     resolution: {integrity: sha512-zL8+UBf+xUIm8zF0vYGJYJMYDqwaBrRRe7S0Kob6zo9Kf+BdqFLEECMI+B6cNIcoQ+el9XM2fvUExwhdDnXjtw==}
     engines: {node: '>=20.9.0'}
+    deprecated: This version has a security vulnerability. Please upgrade to a patched version. See https://nextjs.org/blog/CVE-2025-66478 for more details.
     hasBin: true
     peerDependencies:
       '@opentelemetry/api': ^1.1.0
@@ -7205,9 +7211,10 @@ snapshots:
 
   markdownlint-micromark@0.1.10: {}
 
-  markdownlint-rule-relative-links@4.2.0:
+  markdownlint-rule-relative-links@5.0.1:
     dependencies:
       markdown-it: 14.1.0
+      mime: 4.1.0
 
   markdownlint@0.35.0:
     dependencies:
@@ -7729,6 +7736,8 @@ snapshots:
     dependencies:
       braces: 3.0.3
       picomatch: 2.3.1
+
+  mime@4.1.0: {}
 
   mimic-fn@4.0.0: {}
 
